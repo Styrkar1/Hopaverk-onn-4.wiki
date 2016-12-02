@@ -1,0 +1,5 @@
+The Tower is an old school text based dungeon crawler game; It is pure c# and uses a large variety of functions, classes and inheritances to work.
+While the creators had some creative differences there was no quarrel between them, one aimed for a dark fantasy while the other aimed for a more relaxed casual experience, in the end both were used to some degree.
+The Tower's final state is supposed to span 5 floors with 9 rooms each supporting monsters of increasing difficulty and shops selling and buying items from the player, a number of items and monsters can be found in the game, all the weapons are catered to a certain play style and the monsters only get more challenging with time.
+The Boss monsters and mini bosses can be found on each floor, more horrifying and different from another.
+The Tower is a rogue lite game with turn based combat meaning that if you die, it's game over.

@@ -1,0 +1,4 @@
+The project work was 50% each, we would discuss what one and the other should do and we would do it, when we completed what we said we would do we would do it again.
+This system worked quite well since we never ended up working on the same thing at a time, after we completed what we were doing we'd commit to github and merge our projects, then agree upon what we'd do next.
+Personally, i wouldn't say that either one of us did more than the other and we would always help each other when we encountered problems with the code.
+If i had to say what we worked largely on, i'd say that Magnús worked most on things like movement, and the world the player interacts with while Styrkár worked on combat and the code the player would never directly interact with

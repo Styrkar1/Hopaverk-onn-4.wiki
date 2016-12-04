@@ -43,3 +43,6 @@ World class:
 This class creates items and monsters, it defines their characteristics and then creates them.
 Same goes for the monsters as it defines the loot the monster can drop, adds it to their drop table and creates the monster.
 It also has a few simple functions so find specific items based on their id but they're just simple for each loops.
+
+And finally, the video showing all of the code.
+https://www.youtube.com/watch?v=2nBsyOLBXQ4&feature=youtu.be&hd=1
